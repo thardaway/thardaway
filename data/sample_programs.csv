@@ -1,0 +1,4 @@
+program_id,program_name,program_code,description,importance,regulatory_body
+PROG-001,Federal Risk and Compliance,FRC,"Ensures compliance with federal regulations and security standards for organizations working with government agencies","Critical for federal contracts and handling sensitive government data",NIST/Federal Agencies
+PROG-002,Service Organization Control 2,SOC2,"Framework for managing customer data based on five trust service principles: Security, Availability, Processing Integrity, Confidentiality, and Privacy","Essential for building customer trust and demonstrating security practices",AICPA
+PROG-003,Payment Card Industry Data Security Standard,PCI,"Protects cardholder data and ensures secure payment processing across all organizations that handle credit card information","Required for any organization accepting, processing, storing, or transmitting credit card data",PCI Security Standards Council

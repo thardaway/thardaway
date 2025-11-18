@@ -1,0 +1,11 @@
+application_id,application_name,capability,owner,programs,control_count
+APP-001,User Management,Authentication,IT Security,"FRC,SOC2,PCI",8
+APP-002,Payment Gateway,Payment Processing,Payment Operations,"PCI",6
+APP-003,Security Monitoring,Security Operations,Security Team,"FRC,SOC2",5
+APP-004,Data Storage,Data Management,Infrastructure,"FRC,SOC2,PCI",4
+APP-005,Compliance Platform,Risk Management,Compliance Team,"FRC,SOC2,PCI",3
+APP-006,Network Security,Network Operations,Network Team,"PCI",2
+APP-007,IT Operations,Business Continuity,IT Operations,"FRC,SOC2",4
+APP-008,Infrastructure,System Configuration,Infrastructure,"FRC,SOC2,PCI",6
+APP-009,Human Resources,Training,HR Team,"FRC,SOC2,PCI",3
+APP-010,Facilities,Physical Security,Facilities Team,"FRC,SOC2,PCI",3

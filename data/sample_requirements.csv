@@ -1,0 +1,37 @@
+requirement_id,program,control_id,control_name,requirement_description,evidence_type,frequency,application,capability
+REQ-001,FRC,FRC-AC-001,Access Control,Implement role-based access controls for all systems,Access Control Matrix,Annual,User Management,Authentication
+REQ-002,FRC,FRC-AC-002,Multi-Factor Authentication,Enforce MFA for privileged user access,MFA Configuration Logs,Quarterly,User Management,Authentication
+REQ-003,FRC,FRC-AU-001,Audit Logging,Maintain comprehensive audit logs for all security events,Audit Log Reports,Monthly,Security Monitoring,Logging
+REQ-004,FRC,FRC-IR-001,Incident Response,Document and maintain incident response procedures,IR Playbooks,Annual,Security Operations,Incident Management
+REQ-005,SOC2,SOC2-CC6.1,Logical Access Controls,Implement logical and physical access controls,Access Reviews,Semi-Annual,User Management,Authentication
+REQ-006,SOC2,SOC2-CC6.2,Authentication,Use secure authentication mechanisms,Authentication Policies,Annual,User Management,Authentication
+REQ-007,SOC2,SOC2-CC7.2,Security Monitoring,Monitor systems for security threats,SIEM Reports,Quarterly,Security Monitoring,Threat Detection
+REQ-008,SOC2,SOC2-CC7.3,Incident Management,Respond to and resolve security incidents,Incident Tickets,Ongoing,Security Operations,Incident Management
+REQ-009,PCI,PCI-1.1,Firewall Configuration,Establish and maintain firewall configurations,Firewall Rules,Quarterly,Network Security,Firewall Management
+REQ-010,PCI,PCI-2.1,Vendor Defaults,Change vendor-supplied defaults before deployment,Configuration Standards,Annual,Infrastructure,System Configuration
+REQ-011,PCI,PCI-3.1,Data Encryption,Encrypt cardholder data during storage and transmission,Encryption Policy,Annual,Payment Gateway,Data Protection
+REQ-012,PCI,PCI-8.1,User Identification,Assign unique ID to each user with computer access,User Directory,Quarterly,User Management,Authentication
+REQ-013,FRC,FRC-SC-001,Data Encryption,Encrypt sensitive data at rest and in transit,Encryption Certificates,Annual,Data Storage,Data Protection
+REQ-014,SOC2,SOC2-CC6.7,Data Encryption,Protect data using encryption,Encryption Standards,Annual,Data Storage,Data Protection
+REQ-015,PCI,PCI-10.1,Audit Trail,Implement audit trails for all access to cardholder data,Audit Logs,Quarterly,Payment Gateway,Logging
+REQ-016,FRC,FRC-RA-001,Risk Assessment,Conduct annual risk assessments,Risk Assessment Report,Annual,Compliance,Risk Management
+REQ-017,SOC2,SOC2-CC3.2,Risk Mitigation,Identify and respond to risks,Risk Register,Semi-Annual,Compliance,Risk Management
+REQ-018,PCI,PCI-12.2,Risk Assessment,Perform annual risk assessment,Risk Assessment,Annual,Compliance,Risk Management
+REQ-019,FRC,FRC-SA-001,Security Awareness,Provide security awareness training to all users,Training Records,Annual,Human Resources,Training
+REQ-020,SOC2,SOC2-CC1.4,Security Training,Train personnel on security responsibilities,Training Certificates,Annual,Human Resources,Training
+REQ-021,PCI,PCI-12.6,Security Awareness Program,Implement security awareness program for all personnel,Training Logs,Annual,Human Resources,Training
+REQ-022,FRC,FRC-CP-001,Continuity Planning,Develop and maintain business continuity plans,BCP Documents,Annual,IT Operations,Business Continuity
+REQ-023,SOC2,SOC2-A1.2,Availability,Ensure system availability per service commitments,Uptime Reports,Quarterly,IT Operations,Business Continuity
+REQ-024,PCI,PCI-12.10,Incident Response Plan,Create and maintain incident response plan,IRP Document,Annual,Security Operations,Incident Management
+REQ-025,FRC,FRC-CM-001,Configuration Management,Maintain baseline configurations and change control,Configuration Baselines,Quarterly,Infrastructure,System Configuration
+REQ-026,SOC2,SOC2-CC8.1,Change Management,Control changes to infrastructure and software,Change Tickets,Ongoing,Infrastructure,Change Management
+REQ-027,PCI,PCI-6.1,Vulnerability Management,Identify and address security vulnerabilities,Vulnerability Scans,Quarterly,Security Operations,Vulnerability Management
+REQ-028,FRC,FRC-SI-001,System Monitoring,Monitor system performance and security,Monitoring Dashboards,Ongoing,IT Operations,Performance Monitoring
+REQ-029,SOC2,SOC2-CC7.1,Threat Detection,Detect and prevent security threats,Threat Intelligence,Quarterly,Security Monitoring,Threat Detection
+REQ-030,PCI,PCI-11.2,Vulnerability Scanning,Perform quarterly vulnerability scans,Scan Reports,Quarterly,Security Operations,Vulnerability Management
+REQ-031,FRC,FRC-AC-003,Privileged Access,Control and monitor privileged user access,PAM Reports,Quarterly,User Management,Privileged Access
+REQ-032,SOC2,SOC2-CC6.3,Privileged Access,Restrict privileged access to authorized users,Access Control Lists,Semi-Annual,User Management,Privileged Access
+REQ-033,PCI,PCI-7.1,Access Restriction,Limit access to cardholder data by business need,Access Matrix,Semi-Annual,Payment Gateway,Access Control
+REQ-034,FRC,FRC-PE-001,Physical Security,Protect facilities with physical security controls,Facility Access Logs,Quarterly,Facilities,Physical Security
+REQ-035,SOC2,SOC2-CC6.4,Physical Access,Control physical access to facilities,Badge Reports,Quarterly,Facilities,Physical Security
+REQ-036,PCI,PCI-9.1,Physical Access Controls,Control physical access to cardholder data environment,Access Badges,Quarterly,Facilities,Physical Security
