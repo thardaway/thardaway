@@ -103,10 +103,14 @@ def create_search_table(df: pd.DataFrame):
                         'maxWidth': '300px',
                         'whiteSpace': 'normal',
                         'height': 'auto',
+                        'fontFamily': '"Segoe UI", Arial, sans-serif',
+                        'fontSize': '14px',
                     },
                     style_header={
                         'backgroundColor': 'rgb(230, 230, 230)',
-                        'fontWeight': 'bold'
+                        'fontWeight': 'bold',
+                        'fontFamily': '"Segoe UI", Arial, sans-serif',
+                        'fontSize': '15px',
                     },
                     style_data_conditional=[
                         {
